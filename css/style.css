@@ -1,0 +1,370 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #F2F2F2;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    .logo{
+        line-height: 20px;
+        cursor: pointer;
+    }
+     .icons{
+           display: flex;
+           align-items: center;
+           gap: 5px;
+           padding-right:100px ;
+    }
+    .close-icon{
+        cursor: pointer;
+        margin: 15px 0px 0px 0px;
+        padding: 4px;
+    }
+}
+.icons img{
+    padding: 4px;
+    object-fit: contain;
+    cursor: pointer;
+}
+.icons .active{
+    background-color: #C9E4F9;
+}
+.icons img:hover {
+    background-color: #C9E4F9
+}
+.close-icon:hover{
+    background-color: #C9E4F9;
+}
+/*--end-header-style--*/
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 91.98px;
+   ul{
+    list-style: none;
+   }
+   li{
+    display: inline-block;
+   }
+   a{
+    text-decoration: none;
+    color: black;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 400;
+    line-height: 16px;
+    padding: 10px 20px;
+    text-transform: capitalize;
+   }
+   .active-nav{
+    color: rgb(113, 193, 210);
+   }
+}
+nav a:hover{
+color: rgb(113, 193, 210);
+}
+/*--end-nav-style--*/
+.pre-home{
+    background-image: url(../imgs/bg\ pre\ .jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 361.997px;
+    margin: 0;
+    .home-body{
+      margin-inline: 35px;
+      text-align: center;
+      height: 100%;
+    }
+}
+.h2-home{
+    padding-top: 80px;
+    margin-inline: 200px;
+}
+.h2-home h2{
+        font-family:"Raleway", sans-serif;
+        color:#FFFFFF;
+        font-size: 48px;
+        font-weight: 300;
+        line-height: 52.8px;
+    }
+    .a-home{
+         margin-inline: 357.795px;
+         margin-top: 50px;
+         margin-bottom: 60px;
+    }
+    .a-home a{
+         font-family: "Montserrat", sans-serif;
+         border-radius: 40px;
+         text-align: center;
+         text-transform: uppercase;
+         color: #FFFFFF;
+         background-color: transparent;
+         border: #FFFFFF 2PX solid;
+         line-height: 25.6px;
+         letter-spacing: 1px;
+         font-size: 16px;
+         font-weight: 700;
+         padding-inline: 52px;
+         padding-block: 17px;
+         cursor: pointer;
+    }
+    .a-home:hover a{
+        color: rgb(230,230,230);
+        border: transparent;
+    }
+    /*--end-pre-home-style--*/
+    .get-touch{
+        text-align: center;
+        background-color: #F2F2F2;
+        width: 100%;
+    }
+    .get-touch h2{
+         font-family:"Raleway", sans-serif;
+         color: black;
+         font-size: 48px;
+         font-weight: 400;
+         padding-top: 60px;
+    }
+    .heading-p {
+        color: rgb(51, 51, 51);
+        font-family: "Open Sans", sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 28.8px;
+        margin-top: 35px;
+        margin-inline: 430.497px;
+    }
+    .items{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 35px;
+        width: 80%;
+         margin: auto;
+    }
+    .item{
+        text-align: center;
+        background-color: #FFFFFF;
+        padding: 30px;
+        border-radius: 50px;
+        margin-bottom: 50px;
+    }
+    .item i{
+        background-color: rgb(113, 193, 210);
+        padding: 15px;
+        border-radius: 50%;
+        color: rgb(255, 255, 255);
+        font-size: 26px;
+        margin-inline: 77.1528px;
+    }
+    .item h5{
+       font-family:"Raleway", sans-serif;
+       color: rgb(17, 17, 17);
+       font-size: 20px;
+       font-weight: 700;
+       line-height: 24px; 
+       margin-top: 35px;
+       margin-inline:23.1597px;
+    }
+    .item-p{
+        margin-top: 35px;
+        color: rgb(113, 193, 210);
+        font-family: "Open Sans", sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 39.6px;
+        width: 233.316px;
+    }
+    .item a{
+     font-family: "Open Sans", sans-serif;
+     font-size: 18px;
+     text-decoration: none;
+     color: rgb(17, 17, 17);
+     font-weight: 700;
+     line-height: 39.6px;   
+    }
+    .item .ho-a:hover{
+        color:rgb(241,197,14)
+    }
+    /*--end-get-touch-style--*/
+    .links{
+        text-align: center;
+        width: 90%;
+        margin: auto;
+    }
+    .links-icons i{
+        margin-top: 80px;
+        color: #FFFFFF;
+        background-color: rgb(113, 193, 210);
+         padding: 15px;
+        border-radius: 50%;
+        font-size: 30px;
+        font-weight: 400;
+        margin-left: 35px;
+    }
+    .active-l{
+        margin: 0;
+    }
+    .links-body{
+        margin-bottom: 55px;
+    }
+    .links-body h3{
+        margin-top: 45px;
+        margin-inline: 63.0035px;
+        font-family:"Raleway", sans-serif;
+        color: rgb(17, 17, 17);
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 36px; 
+    }
+    .links-body p{
+        margin-top: 40px;
+        color: rgb(17, 17, 17);
+        font-family: "Open Sans", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 25.6px;
+    }
+    /*--end-links-style--*/
+    .contant-form img{
+        width: 100%;
+    }
+    .contant-us{
+        background-image: url(../imgs/contant-us\ bg.jpeg);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        padding: 60px 20px;
+    }
+    .contant-form{
+        width: 703px;
+        background-color: white;
+        border-radius: 50px;
+        padding: 30px;
+        text-transform: capitalize;
+    }
+    .contant-form h3{
+        text-align: center;
+        margin-bottom: 30px;
+        text-transform: capitalize;
+        font-family: "Ubuntu", sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 36px;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .input-group,
+    .message-group{
+        display: flex;
+        flex-direction: column;
+        input,
+        textarea{
+            width: 100%;
+            border-radius: 20px;
+            background-color: #f2f2f2;
+            border: none;
+            padding: 10px 12px;
+            outline: none;
+            font-family: "Open Sans", sans-serif;
+            color: rgb(179, 179, 179);
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 25.6px;
+        }
+        textarea{
+            height: 123px;
+        }
+    }
+    .inputs-group{
+        display: flex;
+        gap: 30px;
+    }
+    .input-group{
+        width: 50%;
+        input{
+            height: 46px;
+        }
+    }
+    .gallery-group{
+        display: flex;
+        flex-direction: column;
+    }
+    .gallery-items{
+        display: flex;
+        gap: 30px;
+    }
+    .contant-form button{
+        background-color: rgb(113, 193, 210);
+        border-radius: 20px;
+        border: transparent;
+        padding: 10px 106px;
+        width: 273.316px;
+        margin-bottom: 25px;
+        margin-left: 30%;
+        color: white;
+        cursor: pointer;
+        font-family: "Open Sans", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 25.6px;
+        margin-block: 1px;
+        text-transform: uppercase;
+    }
+    form{
+        font-family: "Open Sans", sans-serif;
+        font-size: 16px;
+        color: rgb(17, 17, 17);
+        font-weight: 400;
+        line-height: 25.6px;
+    }
+    /*--end-contant-us-style--*/
+    footer p{
+        color: rgb(255, 255, 255);
+        font-family: "Open Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22.4px;
+    }
+    footer{
+        height:120.365px;
+        text-align: center;
+        background-color: #333333;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+     /*--end-footer-style--*/
+     .footer-bottom{
+        height: 97.5868px;
+        text-align: center;
+        background-color: #333333;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-family: "Open Sans", sans-serif;
+        font-size: 12.8px;
+        line-height: 20,4px;
+     }
+     .footer-bottom a{
+        color: rgb(188, 198, 249);
+        cursor: pointer;
+        padding-inline: 3px;
+     }
+     .footer-bottom a:hover{
+        text-decoration: none;
+        color: rgb(161,161,161);
+     }
